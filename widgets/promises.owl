@@ -1,0 +1,16 @@
+widget "promises" {
+  meta { owl: 7 }
+  size: 6x5
+  source owed = file("~/promises.json") json
+
+  Column {
+    Text { text: "Promised"; style: muted }
+    for p in sortBy(owed, p => p.due) {
+      Row {
+        justify: spaceBetween
+        Text { text: "${p.what}, ${p.who}" }
+        Text { text: fmtTime(p.due, "EEE"); color: accent }
+      }
+    }
+  }
+}

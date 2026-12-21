@@ -1,0 +1,16 @@
+widget "tea" {
+  meta { owl: 7 }
+  size: 6x5
+  source now = clock every 1s
+  state done = 0 persist
+  let left = max(0, done - now)
+
+  onTap: done = left > 0 ? 0 : now + 4 * 60
+  at done { notify("Tea", "Four minutes. Go.") }
+
+  Column {
+    Text { text: "Tea"; style: muted }
+    Text { text: left > 0 ? fmtDuration(left) : "Start"; style: huge }
+    Progress { value: left; max: 240 }
+  }
+}

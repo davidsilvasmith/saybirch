@@ -1,0 +1,19 @@
+name: Ask for something
+description: One thing you'd make your phone do.
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: "Requests are public, so leave out anything private. I pick one a week to try on the real phone, starting once touch works."
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you make your phone do?
+      placeholder: "When I plug it in at night, hide everything except my alarm and tomorrow's first meeting."
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today instead?
+      description: Optional, but it helps me pick.

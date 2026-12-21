@@ -1,0 +1,13 @@
+widget "torch" {
+  meta { owl: 7 }
+  size: 6x5
+  source phone = android.modes
+
+  onTap: { torch("toggle"); haptic() }
+
+  Box {
+    fill: true
+    background: phone.torch ? yellow : surface
+    Text { text: phone.torch ? "off" : "light"; style: huge }
+  }
+}
