@@ -154,3 +154,6 @@ body .sb-analytics-actions a{color:inherit}body .sb-analytics-actions button{min
  .real figure img{object-position:4% 20%}
 }
 @media(max-width:480px){body{font-size:1.0625rem}.me{grid-template-columns:96px 1fr;gap:1.1rem}.me img{width:96px;height:96px}.btn{font-size:1.4rem}.code pre{font-size:.8rem;padding:1rem}.go{display:grid}}
+.top nav a{white-space:nowrap}
+@media(max-width:380px){.top{gap:.75rem}.top nav a:last-child{padding-inline:.8rem}.top .brand{font-size:1.5rem;gap:.4rem}}
+@media(max-width:340px){.top nav{font-size:.92rem}.top nav a:last-child{padding-inline:.6rem}}
